@@ -1,0 +1,8 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as Current page
+    participant Host as InfinityFree
+    Visitor->>Page: Select another language
+    Page-->>Visitor: Provide the equivalent localized URL
+    Visitor->>Host: Request that URL
+    Host-->>Visitor: Return the localized HTML

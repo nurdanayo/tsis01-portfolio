@@ -1,0 +1,6 @@
+flowchart TD
+    Content["Localized strings and case content"] --> Build["Static page generator"]
+    Templates["Shared page templates"] --> Build
+    Build --> Release["Static release"]
+    Assets["CSS, images and fonts"] --> Release
+    Release --> Host["InfinityFree HTTPS hosting"]
